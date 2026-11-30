@@ -9,17 +9,11 @@
 <br>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/17COPR5uHwicrWHVULyFjIhKVOaqXAMl8/view?usp=sharing">
-    <kbd>&nbsp;&nbsp;Resume&nbsp;&nbsp;</kbd>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/yvrjbhatiya/">
-    <kbd>&nbsp;&nbsp;LinkedIn&nbsp;&nbsp;</kbd>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:yuvrajbhatiya57@gmail.com">
-    <kbd>&nbsp;&nbsp;Email Me&nbsp;&nbsp;</kbd>
-  </a>
+  <a href="https://drive.google.com/file/d/17COPR5uHwicrWHVULyFjIhKVOaqXAMl8/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-0d1b3a?style=for-the-badge&labelColor=0d1b3a&color=0d1b3a" height="40" alt="Resume" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/yvrjbhatiya/"><img src="https://img.shields.io/badge/LinkedIn-0d1b3a?style=for-the-badge&labelColor=0d1b3a&color=0d1b3a" height="40" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:yuvrajbhatiya57@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-0d1b3a?style=for-the-badge&labelColor=0d1b3a&color=0d1b3a" height="40" alt="Email Me" /></a>
 </p>
 
 </div>
