@@ -26,46 +26,19 @@
 
 <br>
 
-🔵 <a href="https://github.com/yvrjbhatiya/edumart"><b>EDUMART</b></a>
+<div align="center">
 
-Full-stack e-commerce platform with email OTP verification and separate Vercel + Render deployment.
-
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-0d1117?style=flat-square&logo=redux&logoColor=a678ff)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
+<a href="https://github.com/yvrjbhatiya/edumart"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yvrjbhatiya&repo=edumart&theme=tokyonight&bg_color=0d1117&border_color=1f2937&title_color=4da3ff&icon_color=4da3ff" alt="EDUMART" width="48%" /></a>
+&nbsp;
+<a href="https://github.com/yvrjbhatiya/whisper"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yvrjbhatiya&repo=whisper&theme=tokyonight&bg_color=0d1117&border_color=1f2937&title_color=4da3ff&icon_color=4da3ff" alt="WHISPER" width="48%" /></a>
 
 <br>
 
-🔵 <a href="https://github.com/yvrjbhatiya/whisper"><b>WHISPER</b></a>
+<a href="https://github.com/yvrjbhatiya/shop-see"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yvrjbhatiya&repo=shop-see&theme=tokyonight&bg_color=0d1117&border_color=1f2937&title_color=4da3ff&icon_color=4da3ff" alt="SHOP-SEE" width="48%" /></a>
+&nbsp;
+<a href="https://github.com/yvrjbhatiya/plannix"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yvrjbhatiya&repo=plannix&theme=tokyonight&bg_color=0d1117&border_color=1f2937&title_color=4da3ff&icon_color=4da3ff" alt="PLANNIX" width="48%" /></a>
 
-Real-time chat app with user authentication, live WebSocket messaging, and persisted message history.
-
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
-![Socket.io](https://img.shields.io/badge/Socket.io-0d1117?style=flat-square&logo=socketdotio&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
-
-<br>
-
-🔵 <a href="https://github.com/yvrjbhatiya/shop-see"><b>SHOP-SEE</b></a>
-
-Responsive e-commerce storefront with product browsing, clean UI components, and cart state flows.
-
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
-![Material UI](https://img.shields.io/badge/Material_UI-0d1117?style=flat-square&logo=mui&logoColor=007FFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=1572B6)
-
-<br>
-
-🔵 <a href="https://github.com/yvrjbhatiya/plannix"><b>PLANNIX</b></a>
-
-AI-native collaborative Kanban board — describe a goal in one line and Groq AI builds your live team backlog.
-
-![MERN](https://img.shields.io/badge/MERN-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
-![Socket.io](https://img.shields.io/badge/Socket.io-0d1117?style=flat-square&logo=socketdotio&logoColor=white)
-![Groq AI](https://img.shields.io/badge/Groq_AI-0d1117?style=flat-square&logoColor=white)
+</div>
 
 <br><br>
 
