@@ -7,17 +7,18 @@
 *MCA (Graphic Era University) · BCA (Kumaun University) · Uttarakhand, India*
 
 <br>
+
 <p align="center">
   <a href="https://drive.google.com/file/d/17COPR5uHwicrWHVULyFjIhKVOaqXAMl8/view?usp=sharing">
-    <img src="https://img.shields.io/badge/Resume-0a0e17?style=for-the-badge&logo=readdotcv&logoColor=white&labelColor=0a0e17&color=2a3550" alt="Resume" />
+    <kbd>&nbsp;&nbsp;Resume&nbsp;&nbsp;</kbd>
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/yvrjbhatiya/">
-    <img src="https://img.shields.io/badge/LinkedIn-0a0e17?style=for-the-badge&labelColor=0a0e17&color=2a3550" alt="LinkedIn" />
+    <kbd>&nbsp;&nbsp;LinkedIn&nbsp;&nbsp;</kbd>
   </a>
   &nbsp;&nbsp;
   <a href="mailto:yuvrajbhatiya57@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-0a0e17?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0e17&color=2a3550" alt="Email Me" />
+    <kbd>&nbsp;&nbsp;Email Me&nbsp;&nbsp;</kbd>
   </a>
 </p>
 
