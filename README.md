@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0e17,60:0d1b3a,100:3b1f7a&height=180&section=header&text=Yuvraj%20Singh%20Bhatiya&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer&descSize=22&descColor=4da3ff&descAlignY=68" alt="Yuvraj Singh Bhatiya" width="100%">
 
+<br><br>
+
 **Responsive Web Designs • Full-Stack Development • Designing Interfaces**
 
 *MCA (Graphic Era University) · BCA (Kumaun University) · Uttarakhand, India*
@@ -18,15 +20,11 @@
 
 </div>
 
+<br><br>
+
 ## Featured Projects
 
-<div align="center">
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" align="left" valign="top">
+<br>
 
 🔵 <a href="https://github.com/yvrjbhatiya/edumart"><b>EDUMART</b></a>
 
@@ -37,8 +35,7 @@ Full-stack e-commerce platform with email OTP verification and separate Vercel +
 ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
 
-</td>
-<td width="50%" align="left" valign="top">
+<br>
 
 🔵 <a href="https://github.com/yvrjbhatiya/whisper"><b>WHISPER</b></a>
 
@@ -49,10 +46,7 @@ Real-time chat app with user authentication, live WebSocket messaging, and persi
 ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="left" valign="top">
+<br>
 
 🔵 <a href="https://github.com/yvrjbhatiya/shop-see"><b>SHOP-SEE</b></a>
 
@@ -63,8 +57,7 @@ Responsive e-commerce storefront with product browsing, clean UI components, and
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=1572B6)
 
-</td>
-<td width="50%" align="left" valign="top">
+<br>
 
 🔵 <a href="https://github.com/yvrjbhatiya/plannix"><b>PLANNIX</b></a>
 
@@ -74,17 +67,11 @@ AI-native collaborative Kanban board — describe a goal in one line and Groq AI
 ![Socket.io](https://img.shields.io/badge/Socket.io-0d1117?style=flat-square&logo=socketdotio&logoColor=white)
 ![Groq AI](https://img.shields.io/badge/Groq_AI-0d1117?style=flat-square&logoColor=white)
 
-</td>
-</tr>
-</table>
-
-</div>
-
-</div>
-
-
+<br><br>
 
 ## Tech Stack
+
+<br>
 
 <div align="center">
 
