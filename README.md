@@ -22,11 +22,13 @@
 
 <div align="center">
 
+<div align="center">
+
 <table>
 <tr>
 <td width="50%" align="left" valign="top">
 
-### 🔵 [EDUMART](https://github.com/yvrjbhatiya/edumart)
+🔵 <a href="https://github.com/yvrjbhatiya/edumart"><b>EDUMART</b></a>
 
 Full-stack e-commerce platform with email OTP verification and separate Vercel + Render deployment.
 
@@ -38,7 +40,7 @@ Full-stack e-commerce platform with email OTP verification and separate Vercel +
 </td>
 <td width="50%" align="left" valign="top">
 
-### 🔵 [WHISPER](https://github.com/yvrjbhatiya/whisper)
+🔵 <a href="https://github.com/yvrjbhatiya/whisper"><b>WHISPER</b></a>
 
 Real-time chat app with user authentication, live WebSocket messaging, and persisted message history.
 
@@ -52,7 +54,7 @@ Real-time chat app with user authentication, live WebSocket messaging, and persi
 <tr>
 <td width="50%" align="left" valign="top">
 
-### 🔵 [SHOP-SEE](https://github.com/yvrjbhatiya/shop-see)
+🔵 <a href="https://github.com/yvrjbhatiya/shop-see"><b>SHOP-SEE</b></a>
 
 Responsive e-commerce storefront with product browsing, clean UI components, and cart state flows.
 
@@ -64,7 +66,7 @@ Responsive e-commerce storefront with product browsing, clean UI components, and
 </td>
 <td width="50%" align="left" valign="top">
 
-### 🔵 [PLANNIX](https://github.com/yvrjbhatiya/plannix)
+🔵 <a href="https://github.com/yvrjbhatiya/plannix"><b>PLANNIX</b></a>
 
 AI-native collaborative Kanban board — describe a goal in one line and Groq AI builds your live team backlog.
 
@@ -77,6 +79,10 @@ AI-native collaborative Kanban board — describe a goal in one line and Groq AI
 </table>
 
 </div>
+
+</div>
+
+
 
 ## Tech Stack
 
