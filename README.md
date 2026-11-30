@@ -1,26 +1,37 @@
-<div align="left">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e17,60:0d1b3a,100:3b1f7a&height=170&section=header&text=Yuvraj%20Singh%20Bhatiya&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer&descSize=18&descColor=4da3ff&descAlignY=62" alt="Yuvraj Singh Bhatiya" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0e17,60:0d1b3a,100:3b1f7a&height=180&section=header&text=Yuvraj%20Singh%20Bhatiya&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer&descSize=22&descColor=4da3ff&descAlignY=68" alt="Yuvraj Singh Bhatiya" width="100%">
 
 **Responsive Web Designs • Full-Stack Development • Designing Interfaces**
 
 *MCA (Graphic Era University) · BCA (Kumaun University) · Uttarakhand, India*
 
 <br>
+<p align="center">
+  <a href="https://drive.google.com/file/d/17COPR5uHwicrWHVULyFjIhKVOaqXAMl8/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Resume-0a0e17?style=for-the-badge&logo=readdotcv&logoColor=white&labelColor=0a0e17&color=2a3550" alt="Resume" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/yvrjbhatiya/">
+    <img src="https://img.shields.io/badge/LinkedIn-0a0e17?style=for-the-badge&labelColor=0a0e17&color=2a3550" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:yuvrajbhatiya57@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-0a0e17?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0e17&color=2a3550" alt="Email Me" />
+  </a>
+</p>
 
-[![Resume](https://img.shields.io/badge/Resume-0a0e17?style=for-the-badge&logo=readdotcv&logoColor=white&labelColor=0a0e17&color=2a3550)](https://YOUR-RESUME-LINK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0e17?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0e17&color=2a3550)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Email Me](https://img.shields.io/badge/Email_Me-0a0e17?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0e17&color=2a3550)](mailto:YOUR-EMAIL@example.com)
-
-<br>
+</div>
 
 ## Featured Projects
 
+<div align="center">
+
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="left" valign="top">
 
-### 🔵 [EDUMART](https://github.com/yvrjbhatiya/edumart) &nbsp; 
+### 🔵 [EDUMART](https://github.com/yvrjbhatiya/edumart)
 
 Full-stack e-commerce platform with email OTP verification and separate Vercel + Render deployment.
 
@@ -30,9 +41,9 @@ Full-stack e-commerce platform with email OTP verification and separate Vercel +
 ![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="left" valign="top">
 
-### 🔵 [WHISPER](https://github.com/yvrjbhatiya/whisper) &nbsp;
+### 🔵 [WHISPER](https://github.com/yvrjbhatiya/whisper)
 
 Real-time chat app with user authentication, live WebSocket messaging, and persisted message history.
 
@@ -44,9 +55,9 @@ Real-time chat app with user authentication, live WebSocket messaging, and persi
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="left" valign="top">
 
-### 🟣 [SHOP-SEE](https://github.com/yvrjbhatiya/shop-see) &nbsp;
+### 🔵 [SHOP-SEE](https://github.com/yvrjbhatiya/shop-see)
 
 Responsive e-commerce storefront with product browsing, clean UI components, and cart state flows.
 
@@ -56,9 +67,9 @@ Responsive e-commerce storefront with product browsing, clean UI components, and
 ![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=1572B6)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="left" valign="top">
 
-### 🔵 [PLANNIX](https://github.com/yvrjbhatiya/plannix) &nbsp;
+### 🔵 [PLANNIX](https://github.com/yvrjbhatiya/plannix)
 
 AI-native collaborative Kanban board — describe a goal in one line and Groq AI builds your live team backlog.
 
@@ -70,10 +81,12 @@ AI-native collaborative Kanban board — describe a goal in one line and Groq AI
 </tr>
 </table>
 
+</div>
 
 ## Tech Stack
 
-<img src="https://skillicons.dev/icons?i=js,html,css,react,mui,nodejs,mongodb,redux,git,vercel,postman&theme=dark" alt="Tech stack">
+<div align="center">
 
+<img src="https://skillicons.dev/icons?i=js,html,css,react,mui,nodejs,mongodb,redux,git,vercel,postman&theme=dark" alt="Tech stack">
 
 </div>
